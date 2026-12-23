@@ -607,6 +607,30 @@
     window.addEventListener("resize", onScroll);
     onScroll();
 
+    // 3D tilt on contact cards: follows the mouse pointer (desktop only)
+    if (!reduce && window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+      const TILT_SELECTOR = ".ccard";
+      document.addEventListener("pointermove", function (event) {
+        const card = event.target && event.target.closest ? event.target.closest(TILT_SELECTOR) : null;
+        if (!card) return;
+        const rect = card.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        const px = (event.clientX - rect.left) / rect.width - 0.5;
+        const py = (event.clientY - rect.top) / rect.height - 0.5;
+        card.style.setProperty("--ry", (px * 12).toFixed(2) + "deg");
+        card.style.setProperty("--rx", (-py * 12).toFixed(2) + "deg");
+        card.classList.add("is-tilt");
+      }, { passive: true });
+      document.addEventListener("pointerout", function (event) {
+        const card = event.target && event.target.closest ? event.target.closest(TILT_SELECTOR) : null;
+        if (!card) return;
+        if (event.relatedTarget && card.contains(event.relatedTarget)) return;
+        card.style.removeProperty("--rx");
+        card.style.removeProperty("--ry");
+        card.classList.remove("is-tilt");
+      }, { passive: true });
+    }
+
     // Scroll reveal for sections and cards (also for content added later)
     if (reduce || !("IntersectionObserver" in window)) return;
 

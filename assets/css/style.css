@@ -541,3 +541,22 @@ header.nav.is-stuck{box-shadow:0 12px 30px -14px #431a0838}
 /* 3D carousel: clip side cards at the section edge so the page never scrolls sideways */
 .pc3d{overflow-x:clip}
 @supports not (overflow-x:clip){.pc3d{overflow-x:hidden}}
+
+/* ================= Contact cards: 3D tilt look ================= */
+.ccard{position:relative;transform-style:preserve-3d;transition:transform .38s cubic-bezier(.22,.61,.36,1),box-shadow .38s ease,border-color .25s ease,opacity .6s ease;box-shadow:0 8px 20px -16px #431a0866,0 1px 0 #ffffffcc inset;will-change:transform;background:linear-gradient(160deg,#ffffff 0%,#fffaf2 58%,#fff1dc 100%)}
+.ccard::before{content:"";position:absolute;inset:0;border-radius:18px;pointer-events:none;opacity:0;transition:opacity .35s ease;background:linear-gradient(135deg,#fbbf2433 0%,rgba(251,191,36,0) 42%,rgba(196,74,34,.16) 100%)}
+.ccard::after{content:"";position:absolute;top:-30%;bottom:-30%;left:-70%;width:36%;pointer-events:none;opacity:0;background:linear-gradient(100deg,transparent,#ffffffb8,transparent);transform:skewX(-18deg)}
+.ccard:hover,.ccard.is-tilt{transform:perspective(900px) translateY(-8px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));border-color:#e4bd7c;box-shadow:0 34px 56px -28px #431a0875,0 14px 26px -18px #431a0845}
+.ccard:hover::before,.ccard.is-tilt::before{opacity:1}
+.ccard:hover::after{opacity:1;animation:ccardShine 1.1s ease-out}
+@keyframes ccardShine{from{left:-70%}to{left:140%}}
+.ccard .ic{position:relative;transform:translateZ(34px);transition:transform .38s cubic-bezier(.22,.61,.36,1)}
+.ccard:hover .ic,.ccard.is-tilt .ic{transform:translateZ(48px) scale(1.08)}
+.ccard b{position:relative;transform:translateZ(20px);transition:transform .38s cubic-bezier(.22,.61,.36,1)}
+.ccard:hover b,.ccard.is-tilt b{transform:translateZ(28px)}
+.ccard > span,.ccard > a{position:relative;transform:translateZ(12px)}
+@media (prefers-reduced-motion: reduce){
+  .ccard,.ccard .ic,.ccard b,.ccard > span,.ccard > a{transition:none}
+  .ccard:hover,.ccard.is-tilt{transform:none}
+  .ccard:hover::after{animation:none}
+}
