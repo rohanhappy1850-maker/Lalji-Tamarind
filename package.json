@@ -1,0 +1,10 @@
+{
+  "name": "lalji-tamarind",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Lalji Laxmidas Bhanushali tamarind multi-page website with single-vendor admin panel (zero dependencies)",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}

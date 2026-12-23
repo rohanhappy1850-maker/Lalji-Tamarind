@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Admin-uploaded images (runtime files, not part of the source)
+images/uploads/*
+!images/uploads/.gitkeep
+
+# Unrelated document that came with the original zip
+Vasu-Engicons-Client-Demo-Script.docx

@@ -1,0 +1,163 @@
+{
+  "categories": [
+    {
+      "id": "retail",
+      "name": "Retail Packets",
+      "label": "Retail Packet",
+      "desc": "Branded & private-label packets for shops and retail counters.",
+      "image": "images/07-alrayian-packets.jpg"
+    },
+    {
+      "id": "bulk",
+      "name": "Bulk Packing",
+      "label": "Bulk Packing",
+      "desc": "Bulk boxes, cartons and wholesale lots for distributors & processors.",
+      "image": "images/01-bulk-seeded-box.jpg"
+    },
+    {
+      "id": "export",
+      "name": "Export Grade",
+      "label": "Export Grade",
+      "desc": "Export-ready blocks, cartons and container packing from Mundra Port.",
+      "image": "images/03-export-carton-10kg.jpg"
+    },
+    {
+      "id": "pulp",
+      "name": "Blocks & Slabs",
+      "label": "Blocks & Slabs",
+      "desc": "Seedless slabs, dark blocks and pressed tamarind pulp.",
+      "image": "images/10-seedless-slabs.jpg"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Alrayian Tamarind — Retail Packets",
+      "cat": "retail",
+      "badge": "Export Packing",
+      "price": 185,
+      "mrp": 220,
+      "per": "/packet (indicative)",
+      "img": "images/07-alrayian-packets.jpg",
+      "meta": [
+        "Branded packet",
+        "Export retail pack",
+        "Private label possible"
+      ],
+      "desc": "Alrayian branded tamarind packets as shown in the photo — export packing with Arabic/English labelling. Ready packs for shops and overseas retail counters."
+    },
+    {
+      "id": 2,
+      "name": "Seedless Tamarind Slabs / Blocks",
+      "cat": "pulp",
+      "badge": "Bestseller",
+      "price": 340,
+      "mrp": 400,
+      "per": "/kg (indicative)",
+      "img": "images/10-seedless-slabs.jpg",
+      "meta": [
+        "Seedless",
+        "Pressed slabs",
+        "Plastic packed"
+      ],
+      "desc": "Light-coloured seedless tamarind slabs, each neatly packed in a row. Gives clean pulp with no hassle of removing seeds — ideal for cooking."
+    },
+    {
+      "id": 3,
+      "name": "Dark Tamarind Block (Pulp Block)",
+      "cat": "pulp",
+      "badge": "",
+      "price": 320,
+      "mrp": 380,
+      "per": "/kg (indicative)",
+      "img": "images/17-block-dark-hand.jpg",
+      "meta": [
+        "Dark block",
+        "Dense pulp block",
+        "Plastic wrapped"
+      ],
+      "desc": "A dense, dark-coloured tamarind block packed in plastic wrap — the photo shows its size held in hand. Suitable for both export and processing."
+    },
+    {
+      "id": 4,
+      "name": "Tamarind Block with Seeds",
+      "cat": "export",
+      "badge": "Export Grade",
+      "price": 280,
+      "mrp": 330,
+      "per": "/kg (indicative)",
+      "img": "images/05-block-seeded.jpg",
+      "meta": [
+        "With seeds",
+        "Pressed block",
+        "Export grade"
+      ],
+      "desc": "Pressed tamarind block with seeds — the reddish-brown seeds and pulp layers are clearly visible in the photo. For traditional cooking and export packing."
+    },
+    {
+      "id": 5,
+      "name": "Whole Tamarind Pods with Seeds — Bulk Box",
+      "cat": "bulk",
+      "badge": "Wholesale",
+      "price": 2300,
+      "mrp": 2700,
+      "per": "/box (indicative)",
+      "img": "images/01-bulk-seeded-box.jpg",
+      "meta": [
+        "Whole pods",
+        "With shell & seed",
+        "Bulk box packing"
+      ],
+      "desc": "Whole tamarind pods with shell — bulk packed in a box with plastic lining. A special lot for wholesale trade and pod-grade export."
+    },
+    {
+      "id": 6,
+      "name": "Export Carton 10kg — Tamarind with Seeds",
+      "cat": "export",
+      "badge": "Export Grade",
+      "price": 2400,
+      "mrp": 2850,
+      "per": "/carton (indicative)",
+      "img": "images/03-export-carton-10kg.jpg",
+      "meta": [
+        "10kg carton",
+        "Origin: India",
+        "Printed export label"
+      ],
+      "desc": "Printed 10kg export carton — the label in the photo clearly reads: Product: Tamarind with Seeds, Origin: India. Ready packing for container shipment from Mundra Port."
+    },
+    {
+      "id": 7,
+      "name": "Brown Tamarind Blocks — Bulk Packing",
+      "cat": "bulk",
+      "badge": "",
+      "price": 260,
+      "mrp": 310,
+      "per": "/kg (indicative)",
+      "img": "images/13-brown-blocks-stack.jpg",
+      "meta": [
+        "Bulk blocks",
+        "Plastic wrapped",
+        "Ready stock"
+      ],
+      "desc": "A bulk stack of brown tamarind blocks, each block individually packed in plastic. Ready stock at our warehouse — dispatched promptly as per quantity."
+    },
+    {
+      "id": 8,
+      "name": "Seedless Slabs — Ready Stock (Bulk)",
+      "cat": "export",
+      "badge": "Ready Stock",
+      "price": 3300,
+      "mrp": 3900,
+      "per": "/10kg lot (indicative)",
+      "img": "images/09-seedless-slabs-stack.jpg",
+      "meta": [
+        "Seedless slabs",
+        "Bulk stack",
+        "Export packing"
+      ],
+      "desc": "A large ready-stock stack of seedless slabs — the photo shows complete rows of packed slabs. A consistent-supply lot for regular export orders."
+    }
+  ],
+  "social": {}
+}
