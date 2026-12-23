@@ -560,3 +560,17 @@ header.nav.is-stuck{box-shadow:0 12px 30px -14px #431a0838}
   .ccard:hover,.ccard.is-tilt{transform:none}
   .ccard:hover::after{animation:none}
 }
+
+/* ================= Contact card icons ================= */
+.ccard .ic{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;margin-bottom:12px;color:#fff;box-shadow:0 16px 26px -14px #431a0880,0 1px 0 #ffffff66 inset}
+.ccard .ic svg{width:26px;height:26px;display:block}
+.ccard .ic .waic{width:28px;height:28px;fill:currentColor}
+.ccard .ic.ic-wa{background:linear-gradient(135deg,#2fd96f,#128c4a)}
+.ccard .ic.ic-mail{background:linear-gradient(135deg,#e4573a,#a5311c)}
+.ccard .ic.ic-pin{background:linear-gradient(135deg,#efaa2f,#c44a22)}
+.ccard .ic.ic-bank{background:linear-gradient(135deg,#4a3520,#2b1c10)}
+.ccard a.clink{display:flex;align-items:center;gap:9px;font-size:14.5px;font-weight:700;color:var(--brown);margin-top:5px;padding:3px 0;width:fit-content;transition:color .18s ease,gap .18s ease}
+.ccard a.clink:hover{color:var(--maroon);gap:12px}
+.ccard a.clink svg{width:17px;height:17px;flex-shrink:0;display:block}
+.ccard a.clink .waic{fill:currentColor}
+.ccard a.clink span{font-size:14.5px;color:inherit;font-weight:700}
